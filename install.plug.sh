@@ -16,8 +16,8 @@ ln -sfn "${DIR}/pack" "${HOME}/.local/share/nvim/site/pack"
 
 mkdir -p ~/.vim/tmp/backup ~/.vim/tmp/swap ~/.vim/tmp/undo
 
+# curl -fLo ~/.vim/autoload/plug.vim https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim
 if [ ! -e ~/.vim/autoload/plug.vim ]; then
-    # curl -fLo ~/.vim/autoload/plug.vim https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim
     curl -fLo ~/.vim/autoload/plug.vim https://cdn.jsdelivr.net/gh/junegunn/vim-plug@master/plug.vim
     vim -c PlugInstall -c qa
 else

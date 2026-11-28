@@ -2,6 +2,8 @@
 
 cd "$(dirname $0)"
 
+rm -rf ~/.vim
+
 # plugin manager name : plug/vundle/dein
 PLUGIN_MANAGER="plug"
 
@@ -14,12 +16,3 @@ if [ -f $PLUGIN_MANAGER_INSTALLER ]; then
     sh $PLUGIN_MANAGER_INSTALLER
 fi
 
-# check vim syntax with ALE
-if type pip > /dev/null 2>&1; then
-    echo "install vim-vint"
-    if ! type vint > /dev/null 2>&1; then
-        pip install vim-vint
-        pip install pynvim
-    fi
-    ln -sfn "$(pwd)/vintrc.yaml" "$HOME/.vintrc.yaml"
-fi
