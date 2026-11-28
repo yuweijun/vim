@@ -16,15 +16,10 @@ ln -sfn "${DIR}/pack" "${HOME}/.local/share/nvim/site/pack"
 
 mkdir -p ~/.vim/tmp/backup ~/.vim/tmp/swap ~/.vim/tmp/undo
 
-if [ ! -e ~/.vim/tmp/plug.vim ]; then
-    # curl -fLo ~/.vim/tmp/plug.vim https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim
-    curl -fLo ~/.vim/tmp/plug.vim https://cdn.jsdelivr.net/gh/junegunn/vim-plug@master/plug.vim
+if [ ! -e ~/.vim/autoload/plug.vim ]; then
+    # curl -fLo ~/.vim/autoload/plug.vim https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim
+    curl -fLo ~/.vim/autoload/plug.vim https://cdn.jsdelivr.net/gh/junegunn/vim-plug@master/plug.vim
     vim -c PlugInstall -c qa
-
-    if [ -d tmp/plugged/vim-jsbeautify ]; then
-        cd tmp/plugged/vim-jsbeautify || return
-        git submodule update --init --recursive
-    fi
 else
     vim -c PlugUpdate -c qa
 fi

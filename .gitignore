@@ -1,9 +1,11 @@
 *.swp
 .DS_Store
-fonts
 .netrwhist
 .git
+bundle
+autoload
+plugged
 tmp
+fonts
 before.vimrc
 after.vimrc
-bundle

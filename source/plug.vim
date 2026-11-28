@@ -1,6 +1,6 @@
-source ~/.vim/tmp/plug.vim
+source ~/.vim/autoload/plug.vim
 
-call plug#begin('~/.vim/tmp/plugged')
+call plug#begin('~/.vim/plugged')
 Plug 'jiangmiao/auto-pairs'
 Plug 'junegunn/vim-easy-align'
 Plug 'mileszs/ack.vim'
