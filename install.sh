@@ -2,8 +2,6 @@
 
 cd "$(dirname $0)"
 
-rm -rf ~/.vim
-
 # plugin manager name : plug/vundle/dein
 PLUGIN_MANAGER="plug"
 
